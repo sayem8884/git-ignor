@@ -24,6 +24,7 @@ def guess_the_number():
                 break
         except ValueError:
             print("Please enter a valid number!")
+            print("Hint: The number is between 1 and 10.")
 
 if __name__ == "__main__":
     guess_the_number()
